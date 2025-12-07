@@ -270,7 +270,7 @@ const TWEAKCN_MESSAGE = {
     if (!event.data || typeof event.data.type !== "string") return;
 
     // TODO: Remove localhost once this is live
-    const ALLOWED_ORIGINS = ['https://tweakcn.com', 'http://localhost:3000'];
+    const ALLOWED_ORIGINS = ['https://tweakcn.com', 'http://localhost:3000', "http://localhost:3001", "http://localhost:3003"];
     if (!ALLOWED_ORIGINS.includes(event.origin)){
       sendMessageToParent({ type: TWEAKCN_MESSAGE.EMBED_ERROR, payload: { error: "Origin not allowed. Preview failed to establish the connection with tweakcn." } });
       return;
